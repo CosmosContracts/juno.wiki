@@ -10,6 +10,8 @@ Cosmos Contracts is built using the highly scalable Cosmos SDK framework and agr
 
 
    <a href="https://imgbb.com/"><img src="https://i.ibb.co/Vv0HD6g/lighter.png" alt="lighter" border="0" width="200"/></a>
+   <a href="https://imgbb.com/"><img src="https://i.ibb.co/dPTTwpN/bla.png" alt="darker" border="0" width="200"  /></a>
+
 
 
    Resources Github: https://github.com/CosmosContracts
